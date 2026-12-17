@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Defense Solutions (Gotham, Foundry & AIP for Defense)](https://palantir.com)**  
-
-  Mission-critical defense operating system integrating satellite, drone, ground sensor, and intelligence feeds into a unified operational ontology for joint all-domain command and control (JADC2).
-
-
-
-- **[Anduril Lattice OS](https://anduril.com)**  
-
-  AI-powered autonomous command-and-control software platform that fuses data from thousands of distributed sensors and robotic assets into a single real-time 3D operational picture.
-
-
-
-- **[Shield AI (Hivemind)](https://shield.ai)**  
-
-  Autonomous AI pilot software enabling unmanned aircraft and defense platforms to navigate, execute missions, and coordinate in GPS- and communications-denied environments without remote operators.
-
-
-
-- **[Scale AI Defense (Donovan)](https://scale.com)**  
-
-  AI data infrastructure and mission-planning platform providing defense agencies with battle-tested foundation models, RLHF evaluation, and geospatial/sensor data labeling.
-
-
-
-- **[Primer AI](https://primer.ai)**  
-
-  AI-native intelligence analysis platform leveraging large language models and NLP to ingest, translate, summarize, and extract entities from massive streams of defense and OSINT reporting.
-
-
-
-- **[Rebellion Defense](https://rebelliondefense.com)**  
-
-  Defense software company building AI-driven mission autonomy, cyber readiness, and decision-support products for national security and allied armed forces.
-
-
-
-- **[Helsing](https://helsing.ai)**  
-
-  European defense AI company developing real-time sensor fusion, electronic warfare, and software-defined strike/reconnaissance capabilities for democratic nations.
-
-
-
-- **[Epirus (Leonidas & SmartPower)](https://epirusinc.com)**  
-
-  Software-defined directed-energy and high-power microwave (HPM) counter-electronics platform engineered to neutralize autonomous drone swarms at the tactical edge.
-
-
-
-- **[Vannevar Labs](https://vannevarlabs.com)**  
-
-  Defense technology firm building AI-powered global data collection, multilingual translation, and operational sensemaking tools for national security decision-makers.
-
-
-
-- **[Second Front Systems (Game Warden)](https://secondfront.com)**  
-
-  Accredited DevSecOps platform that accelerates the deployment, compliance, and hosting of commercial and open-source software onto classified and air-gapped defense networks.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Defense Solutions (Gotham, Foundry & AIP for Defense)](https://palantir.com)** | Mission-critical defense operating system integrating satellite, drone, ground sensor, and intelligence feeds into a unified operational ontology for joint all-domain command and control (JADC2). | ~$60,000–$140,000+/year per server core (G-Cloud / enterprise licensing) | AIP Developer Sandbox (`build.palantir.com`) for limited ontology prototyping; 1-to-5 day AIP Bootcamps & scoped enterprise pilots | ~$380B–$450B market cap |
+| **[Anduril Lattice OS](https://anduril.com)** | AI-powered autonomous command-and-control software platform that fuses data from thousands of distributed sensors and robotic assets into a single real-time 3D operational picture. | Fixed-price hardware/software bundles & enterprise contracts (up to $20B 10-year U.S. Army ceiling) | No public free tier; scoped DoD/allied evaluation pilots and joint-force integration trials | ~$90B valuation (~$2.2B 2025 revenue) |
+| **[Scale AI Defense (Donovan)](https://scale.com)** | AI data infrastructure and mission-planning platform providing defense agencies with battle-tested foundation models, RLHF evaluation, and geospatial/sensor data labeling. | ~$1,000,000/month (AWS Marketplace enterprise listing for up to 250 users) | No public free tier; scoped government/OTA evaluation pilots via enterprise sales | $29B valuation (~$1.5B ARR) |
+| **[Shield AI (Hivemind)](https://shield.ai)** | Autonomous AI pilot software enabling unmanned aircraft and defense platforms to navigate, execute missions, and coordinate in GPS- and communications-denied environments without remote operators. | Enterprise licensing for Hivemind Enterprise & V-BAT/X-BAT platform contracts (multi-million-dollar DoD awards) | No public free tier; scoped OEM & defense testbed integration pilots | $28.8B valuation (~$540M projected 2026 revenue) |
+| **[Helsing](https://helsing.ai)** | European defense AI company developing real-time sensor fusion, electronic warfare, and software-defined strike/reconnaissance capabilities for democratic nations. | Multi-hundred-million-euro B2G framework contracts (e.g., Eurofighter Cirra & Bundeswehr HX-2 deals) | No public free tier; sovereign government evaluation & field deployment trials | $18B valuation (~$502M ARR) |
+| **[Epirus (Leonidas & SmartPower)](https://epirusinc.com)** | Software-defined directed-energy and high-power microwave (HPM) counter-electronics platform engineered to neutralize autonomous drone swarms at the tactical edge. | Multi-million-dollar defense unit contracts (e.g., $43.5M–$66.1M U.S. Army IFPC-HPM awards) | No public free tier; government/military field demonstration & prototype trials | ~$1.1B–$2.0B valuation (~$80M+ est. revenue) |
+| **[Vannevar Labs](https://vannevarlabs.com)** | Defense technology firm building AI-powered global data collection, multilingual translation, and operational sensemaking tools for national security decision-makers. | Multi-year DoD/IC enterprise software licenses (federal procurement contracts) | No public free tier; scoped military exercise & agency evaluation pilots | ~$1.5B implied valuation ($575M Series B; ~$81M–$82M est. revenue) |
+| **[Rebellion Defense](https://rebelliondefense.com)** | Defense software company building AI-driven mission autonomy, cyber readiness, and decision-support products for national security and allied armed forces. | Enterprise government & defense contracts (U.S. Navy / USAF Cloud One ACV) | No public free tier; scoped federal/allied proof-of-concept pilots | ~$1.0B–$1.15B valuation (~$50M–$52M est. revenue) |
+| **[Second Front Systems (Game Warden)](https://secondfront.com)** | Accredited DevSecOps platform that accelerates the deployment, compliance, and hosting of commercial and open-source software onto classified and air-gapped defense networks. | B2B SaaS platform subscription (scoped by Impact Level / FedRAMP classification) | No public free tier; scoped ATO readiness & sandbox onboarding demos | ~$750M–$785M valuation (~$28M est. revenue) |
+| **[Primer AI](https://primer.ai)** | AI-native intelligence analysis platform leveraging large language models and NLP to ingest, translate, summarize, and extract entities from massive streams of defense and OSINT reporting. | Enterprise custom contracts & AWS Marketplace private offers (air-gapped/IL5+ tiers) | No public free tier; tailored enterprise/government Proof-of-Concept (PoC) trials | ~$237M total funding (~$14.5M–$47.7M est. ARR) |
 
 
 
