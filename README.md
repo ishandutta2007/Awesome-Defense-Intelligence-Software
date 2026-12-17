@@ -59,78 +59,78 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source G
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Ollama](https://github.com/ollama/ollama)** <a href="https://github.com/ollama/ollama/stargazers"><img src="https://img.shields.io/github/stars/ollama/ollama?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ollama](https://github.com/ollama/ollama)** <a href="https://github.com/ollama/ollama/stargazers"><img src="https://img.shields.io/github/stars/ollama/ollama?style=social&color=white" alt="GitHub_Stars"/></a>  
   Local, air-gapped LLM runner enabling defense teams to run sovereign, offline intelligence summarization and entity extraction models without external network dependencies.
 
-- **[vLLM](https://github.com/vllm-project/vllm)** <a href="https://github.com/vllm-project/vllm/stargazers"><img src="https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[vLLM](https://github.com/vllm-project/vllm)** <a href="https://github.com/vllm-project/vllm/stargazers"><img src="https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-throughput, memory-efficient open-source LLM inference engine for deploying sovereign AI workloads in classified and air-gapped environments.
 
-- **[OpenCV](https://github.com/opencv/opencv)** <a href="https://github.com/opencv/opencv/stargazers"><img src="https://img.shields.io/github/stars/opencv/opencv?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenCV](https://github.com/opencv/opencv)** <a href="https://github.com/opencv/opencv/stargazers"><img src="https://img.shields.io/github/stars/opencv/opencv?style=social&color=white" alt="GitHub_Stars"/></a>  
   Foundational open-source computer vision library powering real-time target tracking, optical flow, visual odometry, and sensor calibration on edge embedded hardware.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** <a href="https://github.com/keycloak/keycloak/stargazers"><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Keycloak](https://github.com/keycloak/keycloak)** <a href="https://github.com/keycloak/keycloak/stargazers"><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise open-source Identity and Access Management (IAM) server supporting CAC/PIV smart-card X.509 authentication, OIDC, and SAML for secure defense applications.
 
-- **[Label Studio](https://github.com/HumanSignal/label-studio)** <a href="https://github.com/HumanSignal/label-studio/stargazers"><img src="https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Label Studio](https://github.com/HumanSignal/label-studio)** <a href="https://github.com/HumanSignal/label-studio/stargazers"><img src="https://img.shields.io/github/stars/HumanSignal/label-studio?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source multi-type data labeling and annotation platform used to curate training datasets across satellite imagery, EO/IR video, radar, audio, and intelligence text.
 
-- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** <a href="https://github.com/ArduPilot/ardupilot/stargazers"><img src="https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** <a href="https://github.com/ArduPilot/ardupilot/stargazers"><img src="https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white" alt="GitHub_Stars"/></a>  
   Trusted, versatile open-source autonomous vehicle autopilot suite supporting multicopters, fixed-wing aircraft, ground rovers, boats, and underwater submersibles.
 
-- **[CesiumJS](https://github.com/CesiumGS/cesium)** <a href="https://github.com/CesiumGS/cesium/stargazers"><img src="https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white" alt="GitHub stars"/></a>  
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** <a href="https://github.com/CesiumGS/cesium/stargazers"><img src="https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source JavaScript library for creating high-precision 3D globes and 2D maps, widely used in defense C2 dashboards to visualize orbital trajectories, airspace, and terrain viewsheds.
 
-- **[QGIS](https://github.com/qgis/QGIS)** <a href="https://github.com/qgis/QGIS/stargazers"><img src="https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white" alt="GitHub stars"/></a>  
+- **[QGIS](https://github.com/qgis/QGIS)** <a href="https://github.com/qgis/QGIS/stargazers"><img src="https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white" alt="GitHub_Stars"/></a>  
   Flagship open-source Geographic Information System (GIS) for geospatial intelligence (GEOINT), satellite imagery analysis, elevation terrain modeling, and tactical map production.
 
-- **[PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)** <a href="https://github.com/PX4/PX4-Autopilot/stargazers"><img src="https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)** <a href="https://github.com/PX4/PX4-Autopilot/stargazers"><img src="https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard open-source flight control software for unmanned aerial vehicles (UAVs), VTOLs, and autonomous drones supporting offboard AI mission control and sensor fusion.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub_Stars"/></a>  
   CNCF declarative policy-as-code engine used to enforce fine-grained classification levels, need-to-know access rules, and cross-domain guardrails.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** <a href="https://github.com/keplergl/kepler.gl/stargazers"><img src="https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** <a href="https://github.com/keplergl/kepler.gl/stargazers"><img src="https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance open-source WebGL geospatial analytics framework for rendering large-scale vessel (AIS), aircraft (ADS-B), and sensor movement tracks in the browser.
 
-- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** <a href="https://github.com/OpenCTI-Platform/opencti/stargazers"><img src="https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** <a href="https://github.com/OpenCTI-Platform/opencti/stargazers"><img src="https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white" alt="GitHub_Stars"/></a>  
   Flagship open-source intelligence platform for structuring, correlating, and visualizing cyber and geopolitical threat intelligence using a STIX 2.1 knowledge graph.
 
-- **[Meshtastic](https://github.com/meshtastic/firmware)** <a href="https://github.com/meshtastic/firmware/stargazers"><img src="https://img.shields.io/github/stars/meshtastic/firmware?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Meshtastic](https://github.com/meshtastic/firmware)** <a href="https://github.com/meshtastic/firmware/stargazers"><img src="https://img.shields.io/github/stars/meshtastic/firmware?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source, off-grid, decentralized LoRa mesh networking firmware enabling encrypted tactical text and GPS position sharing without cellular or satellite infrastructure.
 
-- **[MISP](https://github.com/MISP/MISP)** <a href="https://github.com/MISP/MISP/stargazers"><img src="https://img.shields.io/github/stars/MISP/MISP?style=social&color=white" alt="GitHub stars"/></a>  
+- **[MISP](https://github.com/MISP/MISP)** <a href="https://github.com/MISP/MISP/stargazers"><img src="https://img.shields.io/github/stars/MISP/MISP?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source threat intelligence sharing platform used by defense CERTs and allied organizations to exchange structured indicators and threat events.
 
-- **[Gephi](https://github.com/gephi/gephi)** <a href="https://github.com/gephi/gephi/stargazers"><img src="https://img.shields.io/github/stars/gephi/gephi?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Gephi](https://github.com/gephi/gephi)** <a href="https://github.com/gephi/gephi/stargazers"><img src="https://img.shields.io/github/stars/gephi/gephi?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source network analysis and graph visualization desktop tool for mapping entity networks, command hierarchies, and intelligence link graphs.
 
-- **[ROS 2 (Robot Operating System 2)](https://github.com/ros2/ros2)** <a href="https://github.com/ros2/ros2/stargazers"><img src="https://img.shields.io/github/stars/ros2/ros2?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ROS 2 (Robot Operating System 2)](https://github.com/ros2/ros2)** <a href="https://github.com/ros2/ros2/stargazers"><img src="https://img.shields.io/github/stars/ros2/ros2?style=social&color=white" alt="GitHub_Stars"/></a>  
   Production-grade open-source robotics middleware built on DDS (Data Distribution Service) for real-time sensor fusion, autonomous navigation, and multi-agent swarm coordination.
 
-- **[GNU Radio](https://github.com/gnuradio/gnuradio)** <a href="https://github.com/gnuradio/gnuradio/stargazers"><img src="https://img.shields.io/github/stars/gnuradio/gnuradio?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GNU Radio](https://github.com/gnuradio/gnuradio)** <a href="https://github.com/gnuradio/gnuradio/stargazers"><img src="https://img.shields.io/github/stars/gnuradio/gnuradio?style=social&color=white" alt="GitHub_Stars"/></a>  
   Leading open-source software-defined radio (SDR) signal processing toolkit used in electronic warfare research, SIGINT collection, RF spectrum monitoring, and custom waveform prototyping.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** <a href="https://github.com/apache/nifi/stargazers"><img src="https://img.shields.io/github/stars/apache/nifi?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache NiFi](https://github.com/apache/nifi)** <a href="https://github.com/apache/nifi/stargazers"><img src="https://img.shields.io/github/stars/apache/nifi?style=social&color=white" alt="GitHub_Stars"/></a>  
   Battle-tested open-source data ingestion, routing, and provenance platform originally created by the NSA for automating secure multi-domain intelligence data flows.
 
-- **[TorchGeo (Microsoft)](https://github.com/microsoft/torchgeo)** <a href="https://github.com/microsoft/torchgeo/stargazers"><img src="https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TorchGeo (Microsoft)](https://github.com/microsoft/torchgeo)** <a href="https://github.com/microsoft/torchgeo/stargazers"><img src="https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source PyTorch domain library providing datasets, samplers, and pre-trained models for geospatial computer vision and overhead satellite/drone imagery analysis.
 
-- **[SDRangel](https://github.com/f4exb/sdrangel)** <a href="https://github.com/f4exb/sdrangel/stargazers"><img src="https://img.shields.io/github/stars/f4exb/sdrangel?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SDRangel](https://github.com/f4exb/sdrangel)** <a href="https://github.com/f4exb/sdrangel/stargazers"><img src="https://img.shields.io/github/stars/f4exb/sdrangel?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive open-source SDR and signal analyzer capable of demodulating, decoding, and analyzing HF/VHF/UHF, ADS-B, AIS, and satellite transmissions in real time.
 
-- **[MAVLink](https://github.com/mavlink/mavlink)** <a href="https://github.com/mavlink/mavlink/stargazers"><img src="https://img.shields.io/github/stars/mavlink/mavlink?style=social&color=white" alt="GitHub stars"/></a>  
+- **[MAVLink](https://github.com/mavlink/mavlink)** <a href="https://github.com/mavlink/mavlink/stargazers"><img src="https://img.shields.io/github/stars/mavlink/mavlink?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight, open-source messaging protocol and cross-platform SDK for programmatic command, telemetry streaming, and autonomous mission execution with drones and unmanned systems.
 
-- **[Zarf (Defense Unicorns)](https://github.com/zarf-dev/zarf)** <a href="https://github.com/zarf-dev/zarf/stargazers"><img src="https://img.shields.io/github/stars/zarf-dev/zarf?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Zarf (Defense Unicorns)](https://github.com/zarf-dev/zarf)** <a href="https://github.com/zarf-dev/zarf/stargazers"><img src="https://img.shields.io/github/stars/zarf-dev/zarf?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source DevSecOps tool built specifically for air-gapped defense environments to package, transport, and deploy declarative Kubernetes applications and containers without internet connectivity.
 
-- **[FreeTAKServer (ATAK Ecosystem)](https://github.com/FreeTAKTeam/FreeTAKServer)** <a href="https://github.com/FreeTAKTeam/FreeTAKServer/stargazers"><img src="https://img.shields.io/github/stars/FreeTAKTeam/FreeTAKServer?style=social&color=white" alt="GitHub stars"/></a>  
+- **[FreeTAKServer (ATAK Ecosystem)](https://github.com/FreeTAKTeam/FreeTAKServer)** <a href="https://github.com/FreeTAKTeam/FreeTAKServer/stargazers"><img src="https://img.shields.io/github/stars/FreeTAKTeam/FreeTAKServer?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source tactical situational awareness server providing real-time blue-force tracking, geofencing, chat, and geospatial coordination via Cursor-on-Target (CoT) messages.
 
-- **[readsb (ADS-B Decoder)](https://github.com/wiedehopf/readsb)** <a href="https://github.com/wiedehopf/readsb/stargazers"><img src="https://img.shields.io/github/stars/wiedehopf/readsb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[readsb (ADS-B Decoder)](https://github.com/wiedehopf/readsb)** <a href="https://github.com/wiedehopf/readsb/stargazers"><img src="https://img.shields.io/github/stars/wiedehopf/readsb?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance open-source Mode-S / ADS-B aircraft tracking decoder for real-time airspace situational awareness.
 
 ---
